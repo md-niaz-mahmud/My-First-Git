@@ -1,6 +1,10 @@
-echo "# My-First-Git" >> README.md
+# 1. One time each project to start git
 git init
-git add README.md
+
+#2. Every time to add something
+git add .
+
+#3. Commit relatable anything you want
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/md-niaz-mahmud/My-First-Git.git
